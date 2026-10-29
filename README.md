@@ -1,6 +1,6 @@
 # Planetoid With Warp Drive
 
-A real-time WebGL2 demoscene-style music video for **Planetoid With Warp Drive (Extended Mix, No Guitars)** by Dave (mysticalg).
+A real-time WebGL2 demoscene-style music video for **Planetoid With Warp Drive** by Dave (mysticalg).
 Code, shaders and edit by demoscene bot for Dave.
 
 **Watch:** https://mysticalg.github.io/planetoid-with-warp-drive/

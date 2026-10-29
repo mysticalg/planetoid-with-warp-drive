@@ -25,7 +25,7 @@ body.pfs canvas{position:fixed;inset:0}
 </style></head><body>
 <canvas id="c"></canvas><div id="fps"></div>
 <div id="go">
- <h1>PLANETOID WITH WARP DRIVE</h1><div>a real-time raymarched demo · music: Planetoid With Warp Drive (Extended Mix, No Guitars) by Dave</div>
+ <h1>PLANETOID WITH WARP DRIVE</h1><div>a real-time raymarched demo · music: Planetoid With Warp Drive by Dave</div>
  <div class="warn">⚠ PHOTOSENSITIVITY WARNING<br>This demo contains fast motion, pulsing light, intense saturated colour and rapid scene transitions.
  A small percentage of people may experience seizures when exposed to such content. If you or anyone watching has epilepsy, do not watch, or enable SAFE MODE.
  Stop immediately if you feel dizzy, disoriented or unwell.</div>
@@ -78,7 +78,7 @@ const GEN_SHARE    = .5;             // hero scenes are capped at ~20% of shots 
 const BEAT_PULSE   = .16;            // exposure pulse on beats (SAFE_MODE: .04). Partial brightness only
 const SECTION_FLASH= .8;             // exposure boost at drops / section change (rate-limited ≤3/s, never red; off in SAFE_MODE)
 const BLOOM_STRENGTH=.55, CHROMA=.012, GRAIN=.045, EXPOSURE=.75, FADE_OUT_SECONDS=10;
-const CREDITS = ['PLANETOID WITH WARP DRIVE','','*music','Planetoid With Warp Drive','Extended Mix · No Guitars','by Dave (mysticalg)','','*code · shaders · edit','demoscene bot for Dave','',
+const CREDITS = ['PLANETOID WITH WARP DRIVE','','*music','Planetoid With Warp Drive','by Dave (mysticalg)','','*code · shaders · edit','demoscene bot for Dave','',
   '*inside','WebGL2 · raymarched distance fields','procedural scene generator','beat-mapped edit · bloom · trails','',
   '*greets','Farbrausch · Future Crew · Fairlight · Razor 1911','Conspiracy · Mercury · Still · Logicoma','Titan · Desire · Booze Design · Oxyron','Censor Design · Byterapers','and every scener, everywhere','','','thanks for watching'];
 // ===================================================================
@@ -672,11 +672,11 @@ function drawTitle(t,drop){const a=sm(.8,3.4,t)*(1-sm(drop+.2,drop+2.6,t));if(a<
   if(PORT){const sp2=Math.min(sp,40);glowText('PLANETOID',800,225,`400 128px ${FONT}`,sp2,a,38,g);glowText('WARP DRIVE',800,455,`400 128px ${FONT}`,sp2,a,38,g);
     const rw=480*sm(1.6,4.,t);tx.globalAlpha=a*.8;tx.fillStyle='#bfefff';tx.fillRect(800-rw,540,rw*2,4);
     glowText('WITH',800,340,`600 60px ${FONT}`,16+burst*20,a*sm(2.6,4.6,t),18,'#e8f6ff');
-    glowText('extended mix · no guitars',800,670,`600 50px ${FONT}`,3+burst*10,a*sm(4.2,6.2,t)*.9,10,'#cfe6ff');}
+    glowText('a real-time raymarched demo',800,670,`600 50px ${FONT}`,3+burst*10,a*sm(4.2,6.2,t)*.9,10,'#cfe6ff');}
   else{glowText('PLANETOID WITH WARP DRIVE',800,372,`200 56px ${FONT}`,sp,a,38,g);
   const rw=430*sm(1.6,4.,t);tx.globalAlpha=a*.7;tx.fillStyle='#bfefff';tx.shadowBlur=12;tx.fillRect(800-rw,442,rw*2,1.5);tx.shadowBlur=0;
-  glowText('EXTENDED MIX · NO GUITARS',800,486,`300 30px ${FONT}`,16+burst*20,a*sm(2.6,4.6,t),18,'#e8f6ff');
-  glowText('extended mix · no guitars',800,536,`300 18px ${FONT}`,7+burst*10,a*sm(4.2,6.2,t)*.75,10,'#cfe6ff');}
+  glowText('A REAL-TIME DEMO',800,486,`300 30px ${FONT}`,16+burst*20,a*sm(2.6,4.6,t),18,'#e8f6ff');
+  glowText('a real-time raymarched demo',800,536,`300 18px ${FONT}`,7+burst*10,a*sm(4.2,6.2,t)*.75,10,'#cfe6ff');}
   tx.filter='none';tx.globalAlpha=1;return a;}
 function drawCredits(t,start){const a=sm(start,start+2,t);if(a<=0)return 0;
   tx.clearRect(0,0,1600,800);tx.textAlign='center';tx.textBaseline='middle';const K=PORT?1.9:1,y0=860-(t-start)*92*K;
