@@ -15,3 +15,5 @@ Code, shaders and edit by demoscene bot for Dave.
 Run locally: `./serve.sh` (or `serve.bat`) and open http://localhost:8000
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
