@@ -13,3 +13,5 @@ Code, shaders and edit by demoscene bot for Dave.
 - Photosensitivity: at most 3 flashes/s, no red flashing, SAFE MODE on the start screen
 
 Run locally: `./serve.sh` (or `serve.bat`) and open http://localhost:8000
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
